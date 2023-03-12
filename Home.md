@@ -9,5 +9,11 @@
 
 ![](https://github.com/shaoyulan/memory-leak/blob/main/screenshot.PNG)
 
+## 偵錯工具
+* https://github.com/nolanlawson/fuite/
+* [memory-stats.js](https://github.com/paulirish/memory-stats.js)
+* https://media-codings.com/articles/automatically-detect-memory-leaks-with-puppeteer#running-the-memory-leak-tests
+
+
 
 
